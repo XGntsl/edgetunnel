@@ -5,3 +5,7 @@ main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
 
+# 定义 KV 命名空间绑定（变量名 = 命名空间 ID）
+kv_namespaces = [
+  { binding = "KV", id = "672cdbbb53f248879592c433c3e77e2b" }
+]
